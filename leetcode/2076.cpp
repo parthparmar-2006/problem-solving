@@ -1,4 +1,4 @@
-// Parth Parmar (Parth-Parmar)
+// Parth Parmar (ParthParmar_06)
 // 29 Nov 2026
 
 // Union-find template
