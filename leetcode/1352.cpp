@@ -1,4 +1,4 @@
-// Parth Parmar (Parth-Parmar)
+// Parth Parmar (ParthParmar_06)
 // 23 Nov 2026
 
 class ProductOfNumbers {
